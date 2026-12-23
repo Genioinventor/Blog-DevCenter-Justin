@@ -323,3 +323,27 @@ body *:not(.spinner):not(.loading-spinner):not([class*="spin"])::after {
 .shop-compact-card, .project-card {
   border-top: 2px solid var(--dcx-copper-ink) !important;
 }
+
+/* Copper rule under the hero title; gradient titles use the official red. */
+.hero-title::after {
+  content: "";
+  display: block;
+  width: 72px;
+  height: 2px;
+  margin-top: 14px;
+  border-radius: 2px;
+  background: var(--dcx-copper-ink);
+}
+@media (max-width: 768px) {
+  .hero-title::after { margin-left: auto; margin-right: auto; }
+}
+.hero-title {
+  text-decoration: none !important;
+}
+.gradient-text, .nav-title {
+  background-image: linear-gradient(135deg, var(--dcx-accent), var(--dcx-accent-hover)) !important;
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+  color: transparent !important;
+  -webkit-text-fill-color: transparent !important;
+}
