@@ -279,3 +279,47 @@ body *:not(.spinner):not(.loading-spinner):not([class*="spin"])::after {
   animation-duration: 700ms !important;
   animation-iteration-count: 1 !important;
 }
+
+/* Copper details: frames, rules, badges and icon tiles. Red stays the main action color. */
+:root {
+  --dcx-copper-ink: var(--dcx-copper-deep);
+  --dcx-copper-line: color-mix(in srgb, var(--dcx-copper-deep) 58%, transparent);
+  --dcx-copper-soft: color-mix(in srgb, var(--dcx-copper-deep) 10%, transparent);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --dcx-copper-ink: var(--dcx-copper);
+    --dcx-copper-line: color-mix(in srgb, var(--dcx-copper) 55%, transparent);
+    --dcx-copper-soft: color-mix(in srgb, var(--dcx-copper) 12%, transparent);
+  }
+}
+.nav-logo, .contact-logo-img, .footer-logo {
+  border: 1px solid var(--dcx-copper-line) !important;
+  border-radius: 10px !important;
+  padding: 3px !important;
+  background-color: var(--dcx-copper-soft) !important;
+}
+.hero-title, .section-title, .page-title, h1 {
+  text-decoration: underline !important;
+  text-decoration-color: var(--dcx-copper-ink) !important;
+  text-decoration-thickness: 1.5px !important;
+  text-underline-offset: 9px !important;
+}
+.skill-item {
+  border-top: 2px solid var(--dcx-copper-line) !important;
+}
+.skill-item:hover, .shop-compact-card:hover, .quick-link-item:hover, .contact-method-node:hover, .project-card:hover {
+  border-color: var(--dcx-copper-ink) !important;
+}
+.skill-icon, .quick-link-item svg, .shop-compact-arrow {
+  color: var(--dcx-copper-ink) !important;
+}
+.shop-compact-icon, .node-icon {
+  border: 1px solid var(--dcx-copper-line) !important;
+  border-radius: 10px !important;
+  color: var(--dcx-copper-ink) !important;
+  background-color: var(--dcx-copper-soft) !important;
+}
+.shop-compact-card, .project-card {
+  border-top: 2px solid var(--dcx-copper-ink) !important;
+}
