@@ -280,7 +280,7 @@ body {
 }
 
 .gradient-text {
-    background: linear-gradient(to right, #3b82f6, #a855f7);
+    background: linear-gradient(to right, #6db8ff, #6db8ff);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -291,7 +291,7 @@ body {
 .author-tag {
     display: inline-block;
     font-size: 0.4em;
-    color: #3b82f6;
+    color: #6db8ff;
     font-weight: 700;
     letter-spacing: 0.1em;
     text-transform: uppercase;
@@ -725,7 +725,7 @@ main {
 .nav-title {
     font-size: 1.5rem;
     font-weight: 800;
-    background: linear-gradient(to right, #3b82f6, #a855f7);
+    background: linear-gradient(to right, #6db8ff, #6db8ff);
     -webkit-background-clip: text;
     background-clip: text;
     -webkit-text-fill-color: transparent;
@@ -750,12 +750,12 @@ main {
 }
 
 .gradient-text {
-    background: linear-gradient(to right, #3b82f6, #a855f7) !important;
+    background: linear-gradient(to right, #6db8ff, #6db8ff) !important;
     -webkit-background-clip: text !important;
     background-clip: text !important;
     -webkit-text-fill-color: transparent !important;
     display: inline-block !important;
-    color: #3b82f6 !important; /* Fallback */
+    color: #6db8ff !important; /* Fallback */
 }
 
 .reveal {
@@ -1170,31 +1170,31 @@ main {
 }
 
 .skill-item:nth-child(1) .skill-icon {
-    color: #ea580c;
+    color: #b3261e;
 }
 
 .skill-item:nth-child(2) .skill-icon {
-    color: #3b82f6;
+    color: #6db8ff;
 }
 
 .skill-item:nth-child(3) .skill-icon {
-    color: #eab308;
+    color: #8a5a3e;
 }
 
 .skill-item:nth-child(4) .skill-icon {
-    color: #22c55e;
+    color: #1f66a8;
 }
 
 .skill-item:nth-child(5) .skill-icon {
-    color: #a855f7;
+    color: #6db8ff;
 }
 
 .skill-item:nth-child(6) .skill-icon {
-    color: #06b6d4;
+    color: #1f66a8;
 }
 
 .skill-item:nth-child(7) .skill-icon {
-    color: #ec4899;
+    color: #ff6257;
 }
 
 .skill-name {
@@ -1596,10 +1596,10 @@ main {
     box-shadow: 0 0 20px hsla(var(--primary) / 0.4);
 }
 
-.contact-method-node.whatsapp:hover .node-icon { color: #25D366; border-color: #25D366; }
+.contact-method-node.whatsapp:hover .node-icon { color: #1f66a8; border-color: #1f66a8; }
 .contact-method-node.email:hover .node-icon { color: hsl(var(--primary)); border-color: hsl(var(--primary)); }
 .contact-method-node.github:hover .node-icon { color: #333; border-color: #333; }
-.contact-method-node.discord:hover .node-icon { color: #5865F2; border-color: #5865F2; }
+.contact-method-node.discord:hover .node-icon { color: #6db8ff; border-color: #6db8ff; }
 
 /* Rayos de luz */
 .contact-ray-container {
@@ -2220,17 +2220,17 @@ main {
 }
 
 .style-option input[type="radio"]:checked + .style-preview {
-    border-color: hsl(235, 86%, 65%);
-    background-color: hsla(235, 86%, 65%, 0.1);
-    color: hsl(235, 86%, 65%);
+    border-color: #6db8ff;
+    background-color: color-mix(in srgb, #6db8ff 10%, transparent);
+    color: #6db8ff;
 }
 
 .style-option:hover .style-preview {
-    border-color: hsl(235, 86%, 65%);
+    border-color: #6db8ff;
 }
 
 .custom-style-option .style-preview {
-    background: linear-gradient(135deg, hsla(235, 86%, 65%, 0.1), hsla(var(--chart-2) / 0.1));
+    background: linear-gradient(135deg, color-mix(in srgb, #6db8ff 10%, transparent), hsla(var(--chart-2) / 0.1));
 }
 
 .custom-format-input {
@@ -2266,7 +2266,7 @@ main {
 
 .format-helper input:focus {
     outline: none;
-    border-color: hsl(235, 86%, 65%);
+    border-color: #6db8ff;
 }
 
 .format-hint {
@@ -2284,7 +2284,7 @@ main {
 
 .preview-text {
     font-weight: 600;
-    color: hsl(235, 86%, 65%);
+    color: #6db8ff;
     font-size: 1rem;
 }
 
@@ -2319,7 +2319,7 @@ main {
 
 .input-group input:focus {
     outline: none;
-    border-color: hsl(235, 86%, 65%);
+    border-color: #6db8ff;
 }
 
 .creator-submit {
@@ -2352,19 +2352,19 @@ main {
 .or-divider span {
     font-size: 0.875rem;
     font-weight: 600;
-    color: hsl(235, 86%, 65%);
+    color: #6db8ff;
     white-space: nowrap;
 }
 
 .custom-format-input.always-visible {
     display: block;
     margin-top: 0;
-    background-color: hsla(235, 86%, 65%, 0.05);
-    border: 1px dashed hsl(235, 86%, 65%);
+    background-color: color-mix(in srgb, #6db8ff 5%, transparent);
+    border: 1px dashed #6db8ff;
 }
 
 .format-hint strong {
-    color: hsl(235, 86%, 65%);
+    color: #6db8ff;
 }
 
 .templates-grid {
@@ -2379,8 +2379,8 @@ main {
 }
 
 .template-card {
-    background: #2f3136;
-    border: 1px solid #202225;
+    background: #192331;
+    border: 1px solid #192331;
     border-radius: 0.75rem;
     padding: 1.25rem;
     cursor: pointer;
@@ -2390,8 +2390,8 @@ main {
 }
 
 .template-card:hover {
-    border-color: #5865f2;
-    background: #36393f;
+    border-color: #6db8ff;
+    background: #273140;
     transform: translateY(-2px);
 }
 
@@ -2405,20 +2405,20 @@ main {
 .template-card-name {
     font-size: 1.25rem;
     font-weight: 700;
-    color: #f2f3f5;
+    color: #fbfcfe;
 }
 
 .template-card-price {
     font-size: 1rem;
     font-weight: 700;
-    color: #5865f2;
+    color: #6db8ff;
     padding: 0.25rem 0.75rem;
-    background: hsla(235, 86%, 65%, 0.15);
+    background: color-mix(in srgb, #6db8ff 15%, transparent);
     border-radius: 4px;
 }
 
 .template-card-info {
-    color: #b5bac1;
+    color: #d5dce4;
     font-size: 0.9rem;
     margin-bottom: 1rem;
     line-height: 1.4;
@@ -2444,7 +2444,7 @@ main {
 .template-section-title {
     font-size: 0.9375rem;
     font-weight: 600;
-    color: #949ba4;
+    color: #9aa6b6;
     letter-spacing: 0.02em;
     display: flex;
     align-items: center;
@@ -2453,7 +2453,7 @@ main {
 }
 
 .template-section-title svg {
-    color: #949ba4;
+    color: #9aa6b6;
     opacity: 0.8;
 }
 
@@ -2461,7 +2461,7 @@ main {
     width: 100%;
     max-width: 100%;
     border-radius: 8px;
-    border: 1px solid #3f4147;
+    border: 1px solid #273140;
     box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
     transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
@@ -2475,7 +2475,7 @@ main {
     display: flex;
     flex-direction: column;
     gap: 2px;
-    background: #1e1f22;
+    background: #111823;
     border-radius: 4px;
     padding: 0.5rem;
     max-height: 300px;
@@ -2487,25 +2487,25 @@ main {
 }
 
 .template-channels-list::-webkit-scrollbar-track {
-    background: #1e1f22;
+    background: #111823;
     border-radius: 4px;
 }
 
 .template-channels-list::-webkit-scrollbar-thumb {
-    background: #3f4147;
+    background: #273140;
     border-radius: 4px;
 }
 
 .template-channels-list::-webkit-scrollbar-thumb:hover {
-    background: #4f545c;
+    background: #4a5767;
 }
 
 .template-channel-category {
     font-size: 0.875rem;
     font-weight: 600;
-    color: #f2f3f5;
+    color: #fbfcfe;
     padding: 0.5rem 0.5rem;
-    background: hsla(235, 86%, 65%, 0.1);
+    background: color-mix(in srgb, #6db8ff 10%, transparent);
     border-radius: 3px;
     letter-spacing: 0.02em;
     text-transform: uppercase;
@@ -2520,20 +2520,20 @@ main {
     width: 12px;
     height: 12px;
     border-radius: 50%;
-    background: #5865f2;
+    background: #6db8ff;
     flex-shrink: 0;
 }
 
 .template-channel-category:nth-child(8n)::before {
-    background: #eb459e;
+    background: #ff6257;
 }
 
 .template-channel-category:nth-child(8n+1)::before {
-    background: #fee75c;
+    background: #c99578;
 }
 
 .template-channel-category:nth-child(8n+2)::before {
-    background: #57f287;
+    background: #6db8ff;
 }
 
 .category-arrow {
@@ -2547,7 +2547,7 @@ main {
 
 .template-channel {
     font-size: 0.875rem;
-    color: #b5bac1;
+    color: #d5dce4;
     padding: 0.375rem 0.5rem;
     background: transparent;
     border-radius: 3px;
@@ -2560,7 +2560,7 @@ main {
 .channel-icon {
     font-size: 0.75rem;
     font-weight: 600;
-    color: #949ba4;
+    color: #9aa6b6;
     width: 16px;
     display: flex;
     align-items: center;
@@ -2569,25 +2569,25 @@ main {
 }
 
 .template-text-channel .channel-icon {
-    color: #5865f2;
+    color: #6db8ff;
     font-weight: 700;
 }
 
 .template-voice-channel .channel-icon {
-    color: #57f287;
+    color: #6db8ff;
     font-size: 0.8rem;
 }
 
 .template-channel:hover {
-    background: #35373c;
-    color: #f2f3f5;
+    background: #273140;
+    color: #fbfcfe;
 }
 
 .template-roles-list {
     display: flex;
     flex-direction: column;
     gap: 2px;
-    background: #1e1f22;
+    background: #111823;
     border-radius: 4px;
     padding: 0.5rem;
     max-height: 300px;
@@ -2599,23 +2599,23 @@ main {
 }
 
 .template-roles-list::-webkit-scrollbar-track {
-    background: #1e1f22;
+    background: #111823;
     border-radius: 4px;
 }
 
 .template-roles-list::-webkit-scrollbar-thumb {
-    background: #3f4147;
+    background: #273140;
     border-radius: 4px;
 }
 
 .template-roles-list::-webkit-scrollbar-thumb:hover {
-    background: #4f545c;
+    background: #4a5767;
 }
 
 .template-role {
     font-size: 0.875rem;
     font-weight: 500;
-    color: #f2f3f5;
+    color: #fbfcfe;
     padding: 0.375rem 0.5rem;
     background: transparent;
     border-radius: 3px;
@@ -2630,24 +2630,24 @@ main {
     width: 12px;
     height: 12px;
     border-radius: 50%;
-    background: #5865f2;
+    background: #6db8ff;
     flex-shrink: 0;
 }
 
 .template-role:nth-child(3n)::before {
-    background: #eb459e;
+    background: #ff6257;
 }
 
 .template-role:nth-child(3n+1)::before {
-    background: #fee75c;
+    background: #c99578;
 }
 
 .template-role:nth-child(3n+2)::before {
-    background: #57f287;
+    background: #6db8ff;
 }
 
 .template-role:hover {
-    background: #35373c;
+    background: #273140;
 }
 
 .template-detail {
@@ -2689,12 +2689,12 @@ main {
 }
 
 .btn-request-card {
-    background-color: #5865f2;
+    background-color: #6db8ff;
     color: white;
 }
 
 .btn-request-card:hover {
-    background-color: #7289da;
+    background-color: #6db8ff;
 }
 
 .template-modal {
@@ -2715,8 +2715,8 @@ main {
 }
 
 .template-modal-content {
-    background-color: #36393f;
-    border: 1px solid #202225;
+    background-color: #273140;
+    border: 1px solid #192331;
     border-radius: 1rem;
     max-width: 600px;
     max-height: 85vh;
@@ -2734,14 +2734,14 @@ main {
     background: none;
     border: none;
     font-size: 2rem;
-    color: #949ba4;
+    color: #9aa6b6;
     cursor: pointer;
     transition: color 0.2s;
     z-index: 10;
 }
 
 .template-modal-close:hover {
-    color: #f2f3f5;
+    color: #fbfcfe;
 }
 
 .template-modal-title {
@@ -2750,7 +2750,7 @@ main {
     font-size: 1.25rem;
     font-weight: 700;
     color: white;
-    background: linear-gradient(135deg, #5865f2, #7289da);
+    background: linear-gradient(135deg, #6db8ff, #6db8ff);
 }
 
 .template-modal-image {
@@ -2772,14 +2772,14 @@ main {
 
 .template-modal-info {
     padding: 1.5rem;
-    background-color: #2f3136;
+    background-color: #192331;
 }
 
 .template-modal-info pre {
     font-family: 'Segoe UI', system-ui, sans-serif;
     font-size: 0.9rem;
     line-height: 1.6;
-    color: #dcddde;
+    color: #e5e9ee;
     white-space: pre-wrap;
     word-wrap: break-word;
     margin: 0;
@@ -2974,13 +2974,13 @@ main {
 }
 
 .style-option input[type="radio"]:checked + .style-preview {
-    border-color: hsl(235, 86%, 65%);
-    background-color: hsla(235, 86%, 65%, 0.1);
-    color: hsl(235, 86%, 65%);
+    border-color: #6db8ff;
+    background-color: color-mix(in srgb, #6db8ff 10%, transparent);
+    color: #6db8ff;
 }
 
 .style-option:hover .style-preview {
-    border-color: hsl(235, 86%, 65%);
+    border-color: #6db8ff;
 }
 
 .format-helper {
@@ -3000,7 +3000,7 @@ main {
 
 .format-helper input:focus {
     outline: none;
-    border-color: hsl(235, 86%, 65%);
+    border-color: #6db8ff;
 }
 
 .format-hint {
@@ -3018,7 +3018,7 @@ main {
 
 .preview-text {
     font-weight: 600;
-    color: hsl(235, 86%, 65%);
+    color: #6db8ff;
 }
 
 .creator-inputs {
@@ -3052,7 +3052,7 @@ main {
 
 .input-group input:focus {
     outline: none;
-    border-color: hsl(235, 86%, 65%);
+    border-color: #6db8ff;
 }
 
 .creator-submit {
@@ -3093,15 +3093,15 @@ main {
 .or-divider span {
     font-size: 0.875rem;
     font-weight: 600;
-    color: hsl(235, 86%, 65%);
+    color: #6db8ff;
     white-space: nowrap;
 }
 
 .custom-format-input.always-visible {
     display: block !important;
     margin-top: 0;
-    background-color: hsla(235, 86%, 65%, 0.05);
-    border: 1px dashed hsl(235, 86%, 65%);
+    background-color: color-mix(in srgb, #6db8ff 5%, transparent);
+    border: 1px dashed #6db8ff;
 }
 
 .custom-format-input {
