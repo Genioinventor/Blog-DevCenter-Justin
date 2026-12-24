@@ -577,3 +577,31 @@ img.nav-logo, img.footer-logo, img.contact-logo-img, .contact-central-logo, .log
 .hero-title { color: var(--dcx-text) !important; text-decoration-color: var(--dcx-copper-ink) !important; text-decoration-thickness: 3px !important; text-decoration-line: underline !important; }
 .hero-title::after { height: 4px !important; width: 112px !important; background: var(--dcx-copper-ink) !important; }
 
+/* DevCenterX theme 2026 v3 polish: superficies planas, sin degradados */
+.hero-bg, .devcenter, .shop-compact, .custom-style-option .style-preview,
+.btn-primary::after, .glass::before, .devcenter-icon, .project-image,
+.template-modal-title, .or-divider::before, .or-divider::after {
+  background-image: none !important;
+}
+.hero-bg { background-color: transparent !important; }
+.glass::before { background: none !important; animation: none !important; }
+.btn-primary::after { display: none !important; }
+.devcenter, .shop-compact { background-color: transparent !important; }
+.devcenter-icon, .project-image {
+  background-color: var(--dcx-blue) !important;
+  color: var(--dcx-on-red) !important;
+}
+.template-modal-title {
+  background-color: var(--dcx-red) !important;
+  color: var(--dcx-on-red) !important;
+}
+.logo-pulse { background: none !important; animation: none !important; }
+.ray-line {
+  background: var(--dcx-blue-line) !important;
+  filter: none !important;
+  opacity: 0.35 !important;
+}
+.or-divider::before, .or-divider::after {
+  background: var(--border, #273140) !important;
+  opacity: 0.5 !important;
+}
