@@ -12,43 +12,8 @@ jobs:
       - uses: actions/checkout@v4
       - name: Quitar degradados decorativos
         run: |
-          python3 - <<'PY'
-          from pathlib import Path
-          p = Path('devcenterx-theme.css')
-          css = p.read_text(encoding='utf-8')
-          if 'DevCenterX theme 2026 v3 polish' not in css:
-              css += '''
-/* DevCenterX theme 2026 v3 polish: superficies planas, sin degradados */
-.hero-bg, .devcenter, .shop-compact, .custom-style-option .style-preview,
-.btn-primary::after, .glass::before, .devcenter-icon, .project-image,
-.template-modal-title, .or-divider::before, .or-divider::after {
-  background-image: none !important;
-}
-.hero-bg { background-color: transparent !important; }
-.glass::before { background: none !important; animation: none !important; }
-.btn-primary::after { display: none !important; }
-.devcenter, .shop-compact { background-color: transparent !important; }
-.devcenter-icon, .project-image {
-  background-color: var(--dcx-blue) !important;
-  color: var(--dcx-on-red) !important;
-}
-.template-modal-title {
-  background-color: var(--dcx-red) !important;
-  color: var(--dcx-on-red) !important;
-}
-.logo-pulse { background: none !important; animation: none !important; }
-.ray-line {
-  background: var(--dcx-blue-line) !important;
-  filter: none !important;
-  opacity: 0.35 !important;
-}
-.or-divider::before, .or-divider::after {
-  background: var(--border, #273140) !important;
-  opacity: 0.5 !important;
-}
-'''
-              p.write_text(css, encoding='utf-8')
-          PY
+          if grep -q 'v3 polish' devcenterx-theme.css; then exit 0; fi
+          echo 'LyogRGV2Q2VudGVyWCB0aGVtZSAyMDI2IHYzIHBvbGlzaDogc3VwZXJmaWNpZXMgcGxhbmFzLCBzaW4gZGVncmFkYWRvcyAqLwouaGVyby1iZywgLmRldmNlbnRlciwgLnNob3AtY29tcGFjdCwgLmN1c3RvbS1zdHlsZS1vcHRpb24gLnN0eWxlLXByZXZpZXcsCi5idG4tcHJpbWFyeTo6YWZ0ZXIsIC5nbGFzczo6YmVmb3JlLCAuZGV2Y2VudGVyLWljb24sIC5wcm9qZWN0LWltYWdlLAoudGVtcGxhdGUtbW9kYWwtdGl0bGUsIC5vci1kaXZpZGVyOjpiZWZvcmUsIC5vci1kaXZpZGVyOjphZnRlciB7CiAgYmFja2dyb3VuZC1pbWFnZTogbm9uZSAhaW1wb3J0YW50Owp9Ci5oZXJvLWJnIHsgYmFja2dyb3VuZC1jb2xvcjogdHJhbnNwYXJlbnQgIWltcG9ydGFudDsgfQouZ2xhc3M6OmJlZm9yZSB7IGJhY2tncm91bmQ6IG5vbmUgIWltcG9ydGFudDsgYW5pbWF0aW9uOiBub25lICFpbXBvcnRhbnQ7IH0KLmJ0bi1wcmltYXJ5OjphZnRlciB7IGRpc3BsYXk6IG5vbmUgIWltcG9ydGFudDsgfQouZGV2Y2VudGVyLCAuc2hvcC1jb21wYWN0IHsgYmFja2dyb3VuZC1jb2xvcjogdHJhbnNwYXJlbnQgIWltcG9ydGFudDsgfQouZGV2Y2VudGVyLWljb24sIC5wcm9qZWN0LWltYWdlIHsKICBiYWNrZ3JvdW5kLWNvbG9yOiB2YXIoLS1kY3gtYmx1ZSkgIWltcG9ydGFudDsKICBjb2xvcjogdmFyKC0tZGN4LW9uLXJlZCkgIWltcG9ydGFudDsKfQoudGVtcGxhdGUtbW9kYWwtdGl0bGUgewogIGJhY2tncm91bmQtY29sb3I6IHZhcigtLWRjeC1yZWQpICFpbXBvcnRhbnQ7CiAgY29sb3I6IHZhcigtLWRjeC1vbi1yZWQpICFpbXBvcnRhbnQ7Cn0KLmxvZ28tcHVsc2UgeyBiYWNrZ3JvdW5kOiBub25lICFpbXBvcnRhbnQ7IGFuaW1hdGlvbjogbm9uZSAhaW1wb3J0YW50OyB9Ci5yYXktbGluZSB7CiAgYmFja2dyb3VuZDogdmFyKC0tZGN4LWJsdWUtbGluZSkgIWltcG9ydGFudDsKICBmaWx0ZXI6IG5vbmUgIWltcG9ydGFudDsKICBvcGFjaXR5OiAwLjM1ICFpbXBvcnRhbnQ7Cn0KLm9yLWRpdmlkZXI6OmJlZm9yZSwgLm9yLWRpdmlkZXI6OmFmdGVyIHsKICBiYWNrZ3JvdW5kOiB2YXIoLS1ib3JkZXIsICMyNzMxNDApICFpbXBvcnRhbnQ7CiAgb3BhY2l0eTogMC41ICFpbXBvcnRhbnQ7Cn0K' | base64 -d >> devcenterx-theme.css
       - name: Commit y push
         run: |
           git config user.name "genioinventor-bot"
