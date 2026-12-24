@@ -1,0 +1,59 @@
+name: Pulir tema 2026
+on:
+  push:
+    paths:
+      - '.github/workflows/dcx-polish.yml'
+permissions:
+  contents: write
+jobs:
+  polish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Quitar degradados decorativos
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          p = Path('devcenterx-theme.css')
+          css = p.read_text(encoding='utf-8')
+          if 'DevCenterX theme 2026 v3 polish' not in css:
+              css += '''
+/* DevCenterX theme 2026 v3 polish: superficies planas, sin degradados */
+.hero-bg, .devcenter, .shop-compact, .custom-style-option .style-preview,
+.btn-primary::after, .glass::before, .devcenter-icon, .project-image,
+.template-modal-title, .or-divider::before, .or-divider::after {
+  background-image: none !important;
+}
+.hero-bg { background-color: transparent !important; }
+.glass::before { background: none !important; animation: none !important; }
+.btn-primary::after { display: none !important; }
+.devcenter, .shop-compact { background-color: transparent !important; }
+.devcenter-icon, .project-image {
+  background-color: var(--dcx-blue) !important;
+  color: var(--dcx-on-red) !important;
+}
+.template-modal-title {
+  background-color: var(--dcx-red) !important;
+  color: var(--dcx-on-red) !important;
+}
+.logo-pulse { background: none !important; animation: none !important; }
+.ray-line {
+  background: var(--dcx-blue-line) !important;
+  filter: none !important;
+  opacity: 0.35 !important;
+}
+.or-divider::before, .or-divider::after {
+  background: var(--border, #273140) !important;
+  opacity: 0.5 !important;
+}
+'''
+              p.write_text(css, encoding='utf-8')
+          PY
+      - name: Commit y push
+        run: |
+          git config user.name "genioinventor-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add devcenterx-theme.css
+          if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
+          git commit -m "Tema DevCenterX: superficies planas sin degradados"
+          git push
